@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SULTAN ENTERPRISE | Always Better Service - Electrical & Electronics</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Hind Siliguri for crisp Bengali + English typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Hind Siliguri', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0f294a',
+                            blue: '#164e87',
+                            cyan: '#00d2ff',
+                            dark: '#09192f',
+                            accent: '#ff6b00'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', 'Hind Siliguri', sans-serif;
+            background-color: #f4f7fb;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #09192f 0%, #0f294a 45%, #164e87 80%, #0284c7 100%);
+        }
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 25px -5px rgba(15, 41, 74, 0.12), 0 8px 10px -6px rgba(15, 41, 74, 0.08);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- Top Info Bar (Exact details from Sultan Enterprise Letterhead) -->
+    <div class="bg-brand-dark text-slate-200 text-xs sm:text-sm py-2 px-4 border-b border-slate-700/60">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1">
+                <span><i class="fa-solid fa-location-dot text-brand-cyan mr-1.5"></i>House No: 12, Road: 02, Rupnagor, Mirpur-2, Dhaka-1216</span>
+                <span class="hidden md:inline text-slate-500">|</span>
+                <span class="text-brand-cyan font-semibold tracking-wide">Always Better Service</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+                <a href="tel:01723627246" class="hover:text-brand-cyan transition"><i class="fa-solid fa-phone text-brand-cyan mr-1"></i>01723-627246</a>
+                <a href="tel:01973627246" class="hover:text-brand-cyan transition"><i class="fa-solid fa-phone text-brand-cyan mr-1"></i>01973-627246</a>
+                <a href="mailto:sultanahamed@gmail.com" class="hidden lg:inline hover:text-brand-cyan transition"><i class="fa-solid fa-envelope text-brand-cyan mr-1"></i>sultanahamed@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Sticky Navbar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <div class="flex items-center justify-between gap-3">
+                
+                <!-- Brand Logo (Recreated SE Monogram from Letterhead) -->
+                <a href="#" class="flex items-center gap-3 group shrink-0">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-brand-navy to-brand-blue flex items-center justify-center shadow-md group-hover:scale-105 transition">
+                        <svg viewBox="0 0 120 90" class="w-8 h-8 sm:w-9 sm:h-9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M52 15H24C16.268 15 10 21.268 10 29C10 36.732 16.268 43 24 43H40C46.6274 43 52 48.3726 52 55C52 61.6274 46.6274 67 40 67H10" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+                            <path d="M108 15H74C66.268 15 60 21.268 60 29V53C60 60.732 66.268 67 74 67H108" stroke="#00d2ff" stroke-width="11" stroke-linecap="round"/>
+                            <path d="M62 41H104" stroke="#00d2ff" stroke-width="10" stroke-linecap="round"/>
+                            <line x1="10" y1="79" x2="110" y2="79" stroke="#ffffff" stroke-width="3"/>
+                            <line x1="10" y1="85" x2="110" y2="85" stroke="#00d2ff" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-lg sm:text-2xl font-extrabold tracking-tight text-brand-navy leading-none">
+                            SULTAN <span class="text-brand-blue">ENTERPRISE</span>
+                        </h1>
+                        <p class="text-[11px] sm:text-xs font-semibold text-sky-600 tracking-wider uppercase mt-0.5">Always Better Service</p>
+                    </div>
+                </a>
+
+                <!-- Search Bar (Desktop) -->
+                <div class="hidden md:flex flex-1 max-w-md mx-4">
+                    <div class="relative w-full">
+                        <input type="text" id="searchInput" placeholder="পণ্য খুঁজুন (যেমন: Cable, LED Bulb, Chandelier, Switch)..." 
+                            class="w-full pl-4 pr-10 py-2.5 rounded-full border border-slate-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:outline-none text-sm bg-slate-50 transition">
+                        <button class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-brand-blue">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Actions: Language Toggle, WhatsApp & Cart -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Language Toggle Button (BN / EN) -->
+                    <button onclick="toggleLanguage()" id="langToggleBtn" class="flex items-center gap-1.5 text-xs sm:text-sm font-bold bg-slate-100 hover:bg-slate-200 text-brand-navy px-3 py-2 rounded-full border border-slate-300 transition">
+                        <i class="fa-solid fa-language text-brand-blue text-base"></i>
+                        <span id="langLabel">English</span>
+                    </button>
+
+                    <a href="https://wa.me/8801723627246" target="_blank" class="hidden sm:flex items-center gap-1.5 text-sm font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 px-3 py-2 rounded-full transition">
+                        <i class="fa-brands fa-whatsapp text-emerald-600 text-base"></i>
+                        <span data-bn="হোয়াটসঅ্যাপ" data-en="WhatsApp">হোয়াটসঅ্যাপ</span>
+                    </a>
+
+                    <!-- Cart Button -->
+                    <button onclick="toggleCart()" class="relative bg-gradient-to-r from-brand-navy to-brand-blue hover:from-brand-blue hover:to-brand-navy text-white px-4 py-2.5 rounded-full font-semibold text-sm flex items-center gap-2 shadow-md transition">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="hidden sm:inline" data-bn="কার্ট" data-en="Cart">কার্ট</span>
+                        <span id="cartBadge" class="bg-brand-accent text-white text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Search Bar -->
+            <div class="mt-3 md:hidden">
+                <div class="relative w-full">
+                    <input type="text" id="mobileSearchInput" onkeyup="syncSearch(this.value)" placeholder="পণ্য খুঁজুন (Cable, LED Bulb, Switch, Chandelier)..." 
+                        class="w-full pl-4 pr-10 py-2 rounded-full border border-slate-300 focus:border-brand-blue focus:outline-none text-sm bg-slate-50">
+                    <i class="fa-solid fa-magnifying-glass absolute right-3.5 top-2.5 text-slate-400"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="hero-gradient text-white relative overflow-hidden">
+        <!-- Decorative glowing orbs -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-cyan/20 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-blue-500/20 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                <div class="space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm text-brand-cyan text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-brand-cyan animate-ping"></span>
+                        <span data-bn="১০০% অরিজিনাল ইলেকট্রিক্যাল ও ইন্টেরিয়র পণ্যের বিশ্বস্ত প্রতিষ্ঠান" data-en="100% Original Electrical, Cables & Interior Lighting Store">১০০% অরিজিনাল ইলেকট্রিক্যাল ও ইন্টেরিয়র পণ্যের বিশ্বস্ত প্রতিষ্ঠান</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-extrabold leading-tight" data-bn="ইলেকট্রিক ক্যাবল, লাইটিং ও <span class='text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-sky-300'>ইন্টেরিয়র যন্ত্রপাতির</span> সেরা সমাহার" data-en="Complete Solution for <span class='text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-sky-300'>Cables, Bulbs & Interior</span> Electronics">
+                        ইলেকট্রিক ক্যাবল, লাইটিং ও <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-sky-300">ইন্টেরিয়র যন্ত্রপাতির</span> সেরা সমাহার
+                    </h2>
+                    <p class="text-slate-200 text-base sm:text-lg max-w-xl mx-auto lg:mx-0" data-bn="<strong>SULTAN ENTERPRISE</strong>-এ পাচ্ছেন সব ধরনের হাউজ ওয়্যারিং ক্যাবল, এলইডি বাল্ব, ঝাড়বাতি ও ইন্টেরিয়র লাইট, সুইচ-সকেট, সার্কিট ব্রেকার এবং আধুনিক ইলেকট্রনিক যন্ত্রপাতি।" data-en="At <strong>SULTAN ENTERPRISE</strong>, get all types of electrical cables, LED & interior bulbs, chandeliers, switches, breakers, and modern electronic tools at wholesale & retail prices.">
+                        <strong>SULTAN ENTERPRISE</strong>-এ পাচ্ছেন সব ধরনের হাউজ ওয়্যারিং ক্যাবল, এলইডি বাল্ব, ঝাড়বাতি ও ইন্টেরিয়র লাইট, সুইচ-সকেট, সার্কিট ব্রেকার এবং আধুনিক ইলেকট্রনিক যন্ত্রপাতি।
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-3 pt-2">
+                        <a href="#products" class="bg-gradient-to-r from-brand-accent to-orange-500 hover:from-orange-500 hover:to-brand-accent text-white font-bold px-6 py-3.5 rounded-full shadow-lg shadow-orange-500/30 transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                            <span data-bn="পণ্যসমূহ দেখুন" data-en="Explore Products">পণ্যসমূহ দেখুন</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="https://wa.me/8801723627246?text=Hello%20Sultan%20Enterprise,%20I%20want%20to%20inquire%20about%20electrical%20products." target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-6 py-3.5 rounded-full shadow-lg transition flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span data-bn="হোয়াটসঅ্যাপে অর্ডার" data-en="WhatsApp Order">হোয়াটসঅ্যাপে অর্ডার</span>
+                        </a>
+                        <a href="tel:01723627246" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-5 py-3.5 rounded-full backdrop-blur-sm transition flex items-center gap-2">
+                            <i class="fa-solid fa-phone"></i>
+                            <span data-bn="সরাসরি কল" data-en="Call Now">সরাসরি কল</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Showcase Card -->
+                <div class="relative mx-auto max-w-md lg:max-w-full">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-3xl shadow-2xl">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-brand-dark/60 p-4 rounded-2xl border border-white/10 text-center">
+                                <i class="fa-solid fa-plug-circle-bolt text-3xl text-brand-cyan mb-2"></i>
+                                <h3 class="font-bold text-sm" data-bn="ইলেকট্রিক ক্যাবল" data-en="Electric Cables">ইলেকট্রিক ক্যাবল</h3>
+                                <p class="text-xs text-slate-300" data-bn="BRB, BBS ও কপার ওয়্যার" data-en="100% Pure Copper">BRB, BBS ও কপার ওয়্যার</p>
+                            </div>
+                            <div class="bg-brand-dark/60 p-4 rounded-2xl border border-white/10 text-center">
+                                <i class="fa-solid fa-lightbulb text-3xl text-amber-400 mb-2"></i>
+                                <h3 class="font-bold text-sm" data-bn="এলইডি ও স্মার্ট বাল্ব" data-en="LED & Smart Bulbs">এলইডি ও স্মার্ট বাল্ব</h3>
+                                <p class="text-xs text-slate-300" data-bn="সব ওয়াট ও কালার" data-en="All Watts & Colors">সব ওয়াট ও কালার</p>
+                            </div>
+                            <div class="bg-brand-dark/60 p-4 rounded-2xl border border-white/10 text-center">
+                                <i class="fa-solid fa-wand-magic-sparkles text-3xl text-orange-400 mb-2"></i>
+                                <h3 class="font-bold text-sm" data-bn="ইন্টেরিয়র লাইটিং" data-en="Interior Lighting">ইন্টেরিয়র লাইটিং</h3>
+                                <p class="text-xs text-slate-300" data-bn="ঝাড়বাতি, স্পট ও প্রোফাইল" data-en="Chandelier & Panel">ঝাড়বাতি, স্পট ও প্রোফাইল</p>
+                            </div>
+                            <div class="bg-brand-dark/60 p-4 rounded-2xl border border-white/10 text-center">
+                                <i class="fa-solid fa-screwdriver-wrench text-3xl text-emerald-400 mb-2"></i>
+                                <h3 class="font-bold text-sm" data-bn="ইলেকট্রনিক যন্ত্রপাতি" data-en="Tools & Accessories">ইলেকট্রনিক যন্ত্রপাতি</h3>
+                                <p class="text-xs text-slate-300" data-bn="সুইচ, ব্রেকার ও মিটার" data-en="Switch, Breaker & Meter">সুইচ, ব্রেকার ও মিটার</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 bg-white rounded-2xl shadow-lg p-5 border border-slate-100">
+            <div class="flex items-center gap-3 p-2">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl shrink-0">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-slate-800" data-bn="দ্রুত হোম ও সাইট ডেলিভারি" data-en="Fast Site Delivery">দ্রুত হোম ও সাইট ডেলিভারি</h4>
+                    <p class="text-xs text-slate-500" data-bn="ঢাকা ও সারা দেশে" data-en="Dhaka & Nationwide">ঢাকা ও সারা দেশে</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3 p-2">
+                <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl shrink-0">
+                    <i class="fa-solid fa-certificate"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-slate-800" data-bn="১০০% অরিজিনাল পণ্য" data-en="100% Genuine Products">১০০% অরিজিনাল পণ্য</h4>
+                    <p class="text-xs text-slate-500" data-bn="অফিসিয়াল ওয়ারেন্টি সহ" data-en="With Official Warranty">অফিসিয়াল ওয়ারেন্টি সহ</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3 p-2">
+                <div class="w-11 h-11 rounded-xl bg-orange-50 text-brand-accent flex items-center justify-center text-xl shrink-0">
+                    <i class="fa-solid fa-tags"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-slate-800" data-bn="পাইকারি ও খুচরা মূল্য" data-en="Wholesale & Retail">পাইকারি ও খুচরা মূল্য</h4>
+                    <p class="text-xs text-slate-500" data-bn="প্রজেক্ট ও বাসার জন্য" data-en="Best Market Price">প্রজেক্ট ও বাসার জন্য</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3 p-2">
+                <div class="w-11 h-11 rounded-xl bg-cyan-50 text-sky-600 flex items-center justify-center text-xl shrink-0">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-slate-800">Always Better Service</h4>
+                    <p class="text-xs text-slate-500" data-bn="তাৎক্ষণিক সাপোর্ট" data-en="Instant Customer Support">তাৎক্ষণিক সাপোর্ট</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Products & Filter Section -->
+    <main id="products" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-grow w-full">
+        
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy" data-bn="ইলেকট্রিক্যাল ও ইলেকট্রনিক্স কালেকশন" data-en="Electrical & Electronics Collection">ইলেকট্রিক্যাল ও ইলেকট্রনিক্স কালেকশন</h2>
+                <p class="text-slate-500 text-sm mt-1" data-bn="ক্যাবল, বাল্ব, ইন্টেরিয়র লাইট ও যন্ত্রপাতি বেছে নিয়ে সরাসরি অর্ডার বা হোয়াটসঅ্যাপ করুন" data-en="Select cables, bulbs, interior lights & tools to order or inquire directly via WhatsApp">ক্যাবল, বাল্ব, ইন্টেরিয়র লাইট ও যন্ত্রপাতি বেছে নিয়ে সরাসরি অর্ডার বা হোয়াটসঅ্যাপ করুন</p>
+            </div>
+
+            <!-- Sort Dropdown -->
+            <div class="flex items-center gap-2">
+                <label for="sortSelect" class="text-sm font-medium text-slate-600" data-bn="সাজান:" data-en="Sort by:">সাজান:</label>
+                <select id="sortSelect" onchange="filterProducts()" class="bg-white border border-slate-300 rounded-xl px-3 py-2 text-sm font-medium focus:outline-none focus:border-brand-blue">
+                    <option value="default" data-bn="জনপ্রিয়তা অনুযায়ী" data-en="Popularity">জনপ্রিয়তা অনুযায়ী</option>
+                    <option value="low-high" data-bn="কম দাম থেকে বেশি দাম" data-en="Price: Low to High">কম দাম থেকে বেশি দাম</option>
+                    <option value="high-low" data-bn="বেশি দাম থেকে কম দাম" data-en="Price: High to Low">বেশি দাম থেকে কম দাম</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto pb-4 mb-6 no-scrollbar">
+            <button onclick="setCategory('All', this)" class="cat-btn active px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap transition bg-brand-navy text-white shadow-md" data-bn="সব পণ্য (All)" data-en="All Products">
+                সব পণ্য (All)
+            </button>
+            <button onclick="setCategory('Cables & Wires', this)" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap transition bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+                <i class="fa-solid fa-plug-circle-bolt mr-1.5 text-brand-blue"></i><span data-bn="ইলেকট্রিক ক্যাবল" data-en="Cables & Wires">ইলেকট্রিক ক্যাবল</span>
+            </button>
+            <button onclick="setCategory('Bulbs & Lighting', this)" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap transition bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+                <i class="fa-solid fa-lightbulb mr-1.5 text-amber-500"></i><span data-bn="বিভিন্ন ধরনের বাল্ব" data-en="LED & Smart Bulbs">বিভিন্ন ধরনের বাল্ব</span>
+            </button>
+            <button onclick="setCategory('Interior Lights', this)" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap transition bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+                <i class="fa-solid fa-wand-magic-sparkles mr-1.5 text-purple-500"></i><span data-bn="ইন্টেরিয়র লাইট ও ঝাড়বাতি" data-en="Interior Lighting">ইন্টেরিয়র লাইট ও ঝাড়বাতি</span>
+            </button>
+            <button onclick="setCategory('Switch & Breakers', this)" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap transition bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+                <i class="fa-solid fa-toggle-on mr-1.5 text-sky-500"></i><span data-bn="সুইচ, সকেট ও ব্রেকার" data-en="Switch & Breakers">সুইচ, সকেট ও ব্রেকার</span>
+            </button>
+            <button onclick="setCategory('Tools & Electronics', this)" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap transition bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+                <i class="fa-solid fa-screwdriver-wrench mr-1.5 text-orange-500"></i><span data-bn="ইলেকট্রনিক যন্ত্রপাতি" data-en="Tools & Electronics">ইলেকট্রনিক যন্ত্রপাতি</span>
+            </button>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Products will be injected dynamically via JavaScript -->
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="emptyState" class="hidden text-center py-16 bg-white rounded-3xl border border-slate-200">
+            <i class="fa-solid fa-box-open text-5xl text-slate-300 mb-3"></i>
+            <h3 class="text-xl font-bold text-slate-700" data-bn="কোনো পণ্য খুঁজে পাওয়া যায়নি" data-en="No products found">কোনো পণ্য খুঁজে পাওয়া যায়নি</h3>
+            <p class="text-slate-500 text-sm mt-1" data-bn="অনুগ্রহ করে অন্য নাম দিয়ে খুঁজুন অথবা সব ক্যাটাগরি দেখুন।" data-en="Please try a different keyword or view all categories.">অনুগ্রহ করে অন্য নাম দিয়ে খুঁজুন অথবা সব ক্যাটাগরি দেখুন।</p>
+            <button onclick="resetFilters()" class="mt-4 bg-brand-blue text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-brand-navy transition" data-bn="সব পণ্য দেখুন" data-en="View All Products">
+                সব পণ্য দেখুন
+            </button>
+        </div>
+    </main>
+
+    <!-- Contact & Location Section (Exact details from Letterhead + Direct Call/WhatsApp/Email) -->
+    <section id="contact" class="bg-white border-t border-slate-200 py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-brand-navy via-brand-blue to-sky-700 rounded-3xl p-6 sm:p-10 text-white shadow-xl">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-4">
+                        <span class="bg-white/15 text-brand-cyan text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider" data-bn="আমাদের শোরুম ও সরাসরি যোগাযোগ" data-en="Our Showroom & Direct Contact">আমাদের শোরুম ও সরাসরি যোগাযোগ</span>
+                        <h2 class="text-2xl sm:text-4xl font-extrabold">SULTAN ENTERPRISE</h2>
+                        <p class="text-sky-100 text-sm sm:text-base" data-bn="ইলেকট্রিক ক্যাবল, বাল্ব, ইন্টেরিয়র লাইট ও যন্ত্রপাতি পাইকারি বা খুচরা ক্রয়ের জন্য সরাসরি কল, হোয়াটসঅ্যাপ অথবা ই-মেইল করুন।" data-en="For wholesale or retail purchase of cables, bulbs, interior lights & tools, call, WhatsApp, or email us directly.">
+                            ইলেকট্রিক ক্যাবল, বাল্ব, ইন্টেরিয়র লাইট ও যন্ত্রপাতি পাইকারি বা খুচরা ক্রয়ের জন্য সরাসরি কল, হোয়াটসঅ্যাপ অথবা ই-মেইল করুন।
+                        </p>
+                        
+                        <div class="space-y-3 pt-2 text-sm sm:text-base">
+                            <div class="flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot text-brand-cyan"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-white" data-bn="ঠিকানা:" data-en="Address:">ঠিকানা:</p>
+                                    <p class="text-sky-100">House No: 12, Road: 02, Rupnagor, Mirpur-2, Dhaka-1216.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-phone text-brand-cyan"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-white" data-bn="সরাসরি কল করুন:" data-en="Direct Call:">সরাসরি কল করুন:</p>
+                                    <p class="text-sky-100">
+                                        <a href="tel:01723627246" class="hover:underline font-semibold">01723-627246</a>, 
+                                        <a href="tel:01973627246" class="hover:underline font-semibold">01973-627246</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-envelope text-brand-cyan"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-white" data-bn="ই-মেইল পাঠান:" data-en="Send Email:">ই-মেইল পাঠান:</p>
+                                    <a href="mailto:sultanahamed@gmail.com?subject=Product%20Inquiry%20-%20Sultan%20Enterprise" class="text-sky-100 hover:underline font-semibold">sultanahamed@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Direct Action Buttons -->
+                        <div class="flex flex-wrap gap-3 pt-3">
+                            <a href="https://wa.me/8801723627246" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2.5 rounded-xl font-bold text-sm flex items-center gap-2 shadow-md transition">
+                                <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Chat
+                            </a>
+                            <a href="tel:01723627246" class="bg-white text-brand-navy hover:bg-slate-100 px-4 py-2.5 rounded-xl font-bold text-sm flex items-center gap-2 shadow-md transition">
+                                <i class="fa-solid fa-phone-volume text-brand-blue"></i> Call 01723-627246
+                            </a>
+                            <a href="mailto:sultanahamed@gmail.com" class="bg-brand-dark/50 hover:bg-brand-dark text-white border border-white/20 px-4 py-2.5 rounded-xl font-bold text-sm flex items-center gap-2 transition">
+                                <i class="fa-solid fa-envelope"></i> Email Us
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Direct Email / WhatsApp Inquiry Form -->
+                    <div class="bg-white text-slate-800 p-6 sm:p-8 rounded-2xl shadow-lg">
+                        <h3 class="text-xl font-bold text-brand-navy mb-4" data-bn="সরাসরি মেইল বা হোয়াটসঅ্যাপে মেসেজ পাঠান" data-en="Send Direct Message via Email or WhatsApp">সরাসরি মেইল বা হোয়াটসঅ্যাপে মেসেজ পাঠান</h3>
+                        <form id="inquiryForm" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 uppercase mb-1" data-bn="আপনার নাম" data-en="Your Name">আপনার নাম</label>
+                                <input type="text" id="inqName" required placeholder="আপনার পূর্ণ নাম লিখুন / Your Name" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-brand-blue focus:outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 uppercase mb-1" data-bn="মোবাইল নম্বর" data-en="Phone Number">মোবাইল নম্বর</label>
+                                <input type="tel" id="inqPhone" required placeholder="017XX-XXXXXX" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-brand-blue focus:outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 uppercase mb-1" data-bn="কোন পণ্যগুলো প্রয়োজন?" data-en="Required Items / Inquiry">কোন পণ্যগুলো প্রয়োজন?</label>
+                                <textarea id="inqMsg" rows="3" required placeholder="ক্যাবল, বাল্ব, ইন্টেরিয়র লাইট বা যন্ত্রপাতির তালিকা লিখুন..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-brand-blue focus:outline-none text-sm"></textarea>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <button type="button" onclick="sendViaWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-xl shadow-md transition flex items-center justify-center gap-2 text-sm">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i> <span data-bn="হোয়াটসঅ্যাপে পাঠান" data-en="Send via WhatsApp">হোয়াটসঅ্যাপে পাঠান</span>
+                                </button>
+                                <button type="button" onclick="sendViaEmail()" class="w-full bg-brand-navy hover:bg-brand-blue text-white font-bold py-3 rounded-xl shadow-md transition flex items-center justify-center gap-2 text-sm">
+                                    <i class="fa-solid fa-envelope"></i> <span data-bn="ই-মেইল পাঠান" data-en="Send via Email">ই-মেইল পাঠান</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Quick Action Buttons (WhatsApp & Direct Call) -->
+    <div class="fixed bottom-5 left-5 z-40 flex flex-col gap-3">
+        <a href="https://wa.me/8801723627246" target="_blank" title="Chat on WhatsApp" class="w-13 h-13 p-3.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl flex items-center justify-center transition transform hover:scale-110">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+        <a href="tel:01723627246" title="Direct Call" class="w-13 h-13 p-3.5 rounded-full bg-brand-blue hover:bg-brand-navy text-white shadow-xl flex items-center justify-center transition transform hover:scale-110">
+            <i class="fa-solid fa-phone text-xl"></i>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-slate-400 py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+            <div class="text-center sm:text-left">
+                <p class="text-white font-bold text-base">SULTAN ENTERPRISE</p>
+                <p class="text-xs text-brand-cyan">Always Better Service • House No: 12, Road: 02, Rupnagor, Mirpur-2, Dhaka-1216</p>
+            </div>
+            <p class="text-xs text-center">© 2026 Sultan Enterprise. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Slide-over Shopping Cart Drawer -->
+    <div id="cartDrawer" class="fixed inset-0 z-50 hidden">
+        <!-- Backdrop -->
+        <div onclick="toggleCart()" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity"></div>
+        
+        <!-- Drawer Panel -->
+        <div class="fixed right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col z-10">
+            <div class="p-5 bg-brand-navy text-white flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-bag-shopping text-brand-cyan text-xl"></i>
+                    <h3 class="text-lg font-bold" data-bn="আপনার শপিং কার্ট" data-en="Your Shopping Cart">আপনার শপিং কার্ট</h3>
+                </div>
+                <button onclick="toggleCart()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Cart Items Container -->
+            <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-4">
+                <!-- Cart items injected via JS -->
+            </div>
+
+            <!-- Cart Footer / Checkout -->
+            <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-3">
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-600 font-semibold" data-bn="সর্বমোট বিল:" data-en="Total Amount:">সর্বমোট বিল:</span>
+                    <span id="cartTotal" class="text-2xl font-extrabold text-brand-navy">৳ 0</span>
+                </div>
+                <button onclick="openCheckoutModal()" id="checkoutBtn" disabled class="w-full bg-gradient-to-r from-brand-accent to-orange-500 disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold py-3 rounded-xl shadow-lg transition flex items-center justify-center gap-2">
+                    <span data-bn="অর্ডার কনফার্ম করুন" data-en="Proceed to Checkout">অর্ডার কনফার্ম করুন</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <button onclick="orderCartViaWhatsApp()" id="waCartBtn" disabled class="w-full bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold py-3 rounded-xl shadow-md transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span data-bn="হোয়াটসঅ্যাপে কার্ট অর্ডার করুন" data-en="Order Cart via WhatsApp">হোয়াটসঅ্যাপে কার্ট অর্ডার করুন</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkoutModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+        <div onclick="closeCheckoutModal()" class="fixed inset-0 bg-slate-900/70 backdrop-blur-sm"></div>
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 relative z-10 shadow-2xl">
+            <div class="flex justify-between items-center mb-5">
+                <h3 class="text-xl font-extrabold text-brand-navy" data-bn="অর্ডার তথ্য দিন" data-en="Customer Order Details">অর্ডার তথ্য দিন</h3>
+                <button onclick="closeCheckoutModal()" class="text-slate-400 hover:text-slate-700">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+            <form onsubmit="confirmOrder(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 mb-1" data-bn="ক্রেতার নাম *" data-en="Customer Name *">ক্রেতার নাম *</label>
+                    <input type="text" id="custName" required placeholder="আপনার নাম / Your Name" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-brand-blue focus:outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 mb-1" data-bn="মোবাইল নম্বর *" data-en="Phone Number *">মোবাইল নম্বর *</label>
+                    <input type="tel" id="custPhone" required placeholder="017XX-XXXXXX" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-brand-blue focus:outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 mb-1" data-bn="ডেলিভারি ঠিকানা *" data-en="Delivery Address *">ডেলিভারি ঠিকানা *</label>
+                    <textarea id="custAddress" rows="2" required placeholder="বাসা নং, রোড, এলাকা..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-brand-blue focus:outline-none text-sm"></textarea>
+                </div>
+                <div class="bg-blue-50 p-3 rounded-xl text-xs text-brand-navy flex items-center gap-2">
+                    <i class="fa-solid fa-circle-info text-brand-blue text-base"></i>
+                    <span data-bn="ক্যাশ অন ডেলিভারি (পণ্য হাতে পেয়ে টাকা পরিশোধের সুবিধা)।" data-en="Cash on Delivery available across Dhaka & Bangladesh.">ক্যাশ অন ডেলিভারি (পণ্য হাতে পেয়ে টাকা পরিশোধের সুবিধা)।</span>
+                </div>
+                <button type="submit" class="w-full bg-brand-navy hover:bg-brand-blue text-white font-bold py-3.5 rounded-xl shadow-lg transition" data-bn="অর্ডার সম্পন্ন করুন" data-en="Confirm Order">
+                    অর্ডার সম্পন্ন করুন
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification -->
+    <div id="toastBox" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-brand-dark text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <p id="toastMessage" class="text-sm font-medium">পণ্যটি কার্টে যোগ করা হয়েছে!</p>
+        </div>
+    </div>
+
+    <!-- Application Logic -->
+    <script>
+        // Comprehensive Electrical, Cables, Bulbs, Interior Lighting & Tools Catalog
+        const products = [
+            {
+                id: 1,
+                nameBn: "BRB / BBS 2.5 RM পিওর কপার ইলেকট্রিক ক্যাবল (১ কয়েল - ১০০ গজ)",
+                nameEn: "BRB / BBS 2.5 RM 100% Pure Copper House Wiring Cable (1 Coil)",
+                category: "Cables & Wires",
+                price: 4850,
+                oldPrice: 5200,
+                badge: "100% Copper",
+                warrantyBn: "অরিজিনাল ফায়ার-প্রুফ ইনসুলেশন",
+                warrantyEn: "Original Fire-Retardant PVC",
+                image: "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 2,
+                nameBn: "সুপারস্টার / ফিলিপস ১৫ ওয়াট হাই-ব্রাইটনেস LED বাল্ব (প্যাক অফ ৪)",
+                nameEn: "Super Star / Philips 15W High-Brightness LED Bulb (Pack of 4)",
+                category: "Bulbs & Lighting",
+                price: 760,
+                oldPrice: 880,
+                badge: "Best Seller",
+                warrantyBn: "২ বছরের রিপ্লেসমেন্ট গ্যারান্টি",
+                warrantyEn: "2 Years Replacement Guarantee",
+                image: "https://images.unsplash.com/photo-1550985543-f47f38aeee65?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 3,
+                nameBn: "আধুনিক ক্রিস্টাল গোল্ডেন LED ঝাড়বাতি (ইন্টেরিয়র সিলিং লাইট)",
+                nameEn: "Modern Crystal Golden LED Chandelier (Interior Ceiling Light)",
+                category: "Interior Lights",
+                price: 8500,
+                oldPrice: 10200,
+                badge: "Luxury Interior",
+                warrantyBn: "৩ কালার চেঞ্জিং (Warm/Cool/Day)",
+                warrantyEn: "3-Color Changing (Warm/Cool/Day)",
+                image: "https://images.unsplash.com/photo-1543198126-a8ad8e47fb22?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 4,
+                nameBn: "রিসেসড COB স্পট লাইট ও ফলস সিলিং প্যানেল লাইট (১২ ওয়াট)",
+                nameEn: "Recessed COB Spot Light & False Ceiling Panel Light (12W)",
+                category: "Interior Lights",
+                price: 450,
+                oldPrice: 550,
+                badge: "Interior Choice",
+                warrantyBn: "অ্যান্টি-গ্লেয়ার অ্যালুমিনিয়াম বডি",
+                warrantyEn: "Anti-Glare Aluminum Body",
+                image: "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 5,
+                nameBn: "RGB স্ট্রিপ লাইট ও অ্যালুমিনিয়াম প্রোফাইল সেট (রিমোট কন্ট্রোলসহ)",
+                nameEn: "RGB LED Strip Light & Aluminum Profile Set with Remote",
+                category: "Interior Lights",
+                price: 1450,
+                oldPrice: 1750,
+                badge: "Smart Decor",
+                warrantyBn: "১৬ মিলিয়ন কালার মোড + অ্যাডাপ্টার",
+                warrantyEn: "16M Color Modes + Power Adapter",
+                image: "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 6,
+                nameBn: "স্নাইডার / হ্যাভেলস ৩২ অ্যাম্পিয়ার ডাবল পোল MCB সার্কিট ব্রেকার",
+                nameEn: "Schneider / Havells 32A Double Pole MCB Circuit Breaker",
+                category: "Switch & Breakers",
+                price: 920,
+                oldPrice: 1100,
+                badge: "Safety First",
+                warrantyBn: "ওভারলোড ও শর্ট-সার্কিট প্রোটেকশন",
+                warrantyEn: "Overload & Short-Circuit Protection",
+                image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 7,
+                nameBn: "প্রিমিয়াম গ্লাস ফিনিশ ৪ গ্যাং স্মার্ট ওয়াল সুইচ ও মাল্টি সকেট",
+                nameEn: "Premium Glass Finish 4-Gang Wall Switch & Multi Socket",
+                category: "Switch & Breakers",
+                price: 680,
+                oldPrice: 800,
+                badge: "Modern Look",
+                warrantyBn: "ফায়ার-প্রুফ পিসি বডি ও ব্রাস কন্টাক্ট",
+                warrantyEn: "Fire-Proof PC Body & Brass Contact",
+                image: "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 8,
+                nameBn: "ডিজিটাল ক্ল্যাম্প মাল্টিমিটার, সোল্ডারিং আয়রন ও ইলেকট্রিশিয়ান টুল কিট",
+                nameEn: "Digital Clamp Multimeter, Soldering Iron & Electrician Tool Kit",
+                category: "Tools & Electronics",
+                price: 2350,
+                oldPrice: 2800,
+                badge: "Pro Toolkit",
+                warrantyBn: "এসি/ডিসি ভোল্টেজ ও অ্যাম্পিয়ার টেস্টার",
+                warrantyEn: "AC/DC Voltage & Current Tester",
+                image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 9,
+                nameBn: "এমারজেন্সি রিচার্জেবল AC/DC ইনভার্টার LED বাল্ব (১৮ ওয়াট)",
+                nameEn: "Emergency Rechargeable AC/DC Inverter LED Bulb (18W)",
+                category: "Bulbs & Lighting",
+                price: 420,
+                oldPrice: 500,
+                badge: "4 Hrs Backup",
+                warrantyBn: "বিদ্যুৎ চলে গেলে অটো জ্বলবে",
+                warrantyEn: "Auto-On During Power Cut",
+                image: "https://images.unsplash.com/photo-1532007271951-c487760934ae?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 10,
+                nameBn: "হেভি-ডিউটি ৩-কোর ফ্লেক্সিবল পাওয়ার ক্যাবল (প্রতি গজ / কয়েল)",
+                nameEn: "Heavy-Duty 3-Core Flexible Industrial & Home Power Cable",
+                category: "Cables & Wires",
+                price: 3200,
+                oldPrice: 3600,
+                badge: "Heavy Duty",
+                warrantyBn: "এসি, ফ্রিজ ও সাবমারসিবল পাম্পের জন্য",
+                warrantyEn: "Ideal for AC, Fridge & Submersible Pump",
+                image: "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 11,
+                nameBn: "ভিন্টেজ ওয়াল স্কন্স ও বেডসাইড ওয়ার্ম ডেকোরেটিভ ল্যাম্প",
+                nameEn: "Vintage Wall Sconce & Bedside Warm Decorative Lamp",
+                category: "Interior Lights",
+                price: 1950,
+                oldPrice: 2400,
+                badge: "Aesthetic",
+                warrantyBn: "হোটেল, রেস্টুরেন্ট ও বেডরুমের জন্য",
+                warrantyEn: "For Bedroom, Cafe & Interior Decor",
+                image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 12,
+                nameBn: "মাল্টি-প্লাগ হেভি এক্সটেনশন বোর্ড (সারজ প্রোটেক্টর ও USB পোর্টসহ)",
+                nameEn: "Heavy-Duty Extension Power Strip with Surge Protector & USB",
+                category: "Tools & Electronics",
+                price: 1150,
+                oldPrice: 1350,
+                badge: "Overload Safe",
+                warrantyBn: "২৫০০ ওয়াট পর্যন্ত লোড ক্ষমতা",
+                warrantyEn: "Up to 2500W High Load Capacity",
+                image: "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=600&q=80"
+            }
+        ];
+
+        let currentCategory = 'All';
+        let currentLang = 'bn';
+        let cart = [];
+
+        // Toggle between Bangla and English across the entire site
+        function toggleLanguage() {
+            currentLang = currentLang === 'bn' ? 'en' : 'bn';
+            document.getElementById('langLabel').textContent = currentLang === 'bn' ? 'English' : 'বাংলা';
+
+            // Update all elements with data-bn and data-en attributes
+            document.querySelectorAll('[data-bn]').forEach(el => {
+                el.innerHTML = el.getAttribute(`data-${currentLang}`);
+            });
+
+            // Update search placeholders
+            const searchPlaceholder = currentLang === 'bn' 
+                ? "পণ্য খুঁজুন (যেমন: Cable, LED Bulb, Chandelier, Switch)..." 
+                : "Search products (e.g., Cable, LED Bulb, Chandelier, Switch)...";
+            document.getElementById('searchInput').placeholder = searchPlaceholder;
+            document.getElementById('mobileSearchInput').placeholder = searchPlaceholder;
+
+            filterProducts();
+            updateCartUI();
+        }
+
+        // Format currency in BDT
+        function formatPrice(amount) {
+            return '৳ ' + amount.toLocaleString('en-IN');
+        }
+
+        // Render Products
+        function renderProducts(list) {
+            const grid = document.getElementById('productGrid');
+            const emptyState = document.getElementById('emptyState');
+            grid.innerHTML = '';
+
+            if (list.length === 0) {
+                emptyState.classList.remove('hidden');
+                return;
+            } else {
+                emptyState.classList.add('hidden');
+            }
+
+            list.forEach(product => {
+                const pName = currentLang === 'bn' ? product.nameBn : product.nameEn;
+                const pWarranty = currentLang === 'bn' ? product.warrantyBn : product.warrantyEn;
+                const addCartText = currentLang === 'bn' ? 'কার্টে যোগ করুন' : 'Add to Cart';
+                const waText = encodeURIComponent(`Hello Sultan Enterprise, I want to know the price/details of: ${product.nameEn} (৳${product.price})`);
+
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-2xl border border-slate-200/80 overflow-hidden flex flex-col card-hover';
+                card.innerHTML = `
+                    <div class="relative h-52 bg-slate-100 overflow-hidden group">
+                        <img src="${product.image}" alt="${pName}" 
+                            onerror="this.src='https://placehold.co/600x400/0f294a/00d2ff?text=Sultan+Enterprise'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 left-3 bg-brand-navy/90 backdrop-blur-sm text-brand-cyan text-xs font-bold px-3 py-1 rounded-full">
+                            ${product.badge}
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-semibold text-sky-600 uppercase tracking-wider">${product.category}</span>
+                            <h3 class="font-bold text-slate-800 text-base mt-1 line-clamp-2 leading-snug">${pName}</h3>
+                            <p class="text-xs text-emerald-600 font-medium mt-2 flex items-center gap-1">
+                                <i class="fa-solid fa-shield-check"></i> ${pWarranty}
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-slate-100">
+                            <div class="flex items-baseline gap-2 mb-3">
+                                <span class="text-xl font-extrabold text-brand-navy">${formatPrice(product.price)}</span>
+                                <span class="text-xs text-slate-400 line-through">${formatPrice(product.oldPrice)}</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <button onclick="addToCart(${product.id})" class="flex-1 bg-brand-blue hover:bg-brand-navy text-white font-semibold py-2.5 px-3 rounded-xl text-sm transition flex items-center justify-center gap-1.5 shadow-sm">
+                                    <i class="fa-solid fa-cart-plus"></i>
+                                    <span>${addCartText}</span>
+                                </button>
+                                <a href="https://wa.me/8801723627246?text=${waText}" target="_blank" title="Inquire on WhatsApp" class="bg-emerald-500 hover:bg-emerald-600 text-white p-2.5 rounded-xl transition flex items-center justify-center shadow-sm">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Category Selection
+        function setCategory(category, btnEl) {
+            currentCategory = category;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                btn.classList.remove('bg-brand-navy', 'text-white', 'shadow-md');
+                btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+            });
+            if (btnEl) {
+                btnEl.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                btnEl.classList.add('bg-brand-navy', 'text-white', 'shadow-md');
+            }
+            filterProducts();
+        }
+
+        // Sync Mobile & Desktop Search
+        function syncSearch(val) {
+            document.getElementById('searchInput').value = val;
+            filterProducts();
+        }
+
+        document.getElementById('searchInput').addEventListener('input', filterProducts);
+
+        // Filter & Sort Logic
+        function filterProducts() {
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+            const sortType = document.getElementById('sortSelect').value;
+
+            let filtered = products.filter(p => {
+                const matchesCat = currentCategory === 'All' || p.category === currentCategory;
+                const matchesSearch = p.nameBn.toLowerCase().includes(query) || 
+                                      p.nameEn.toLowerCase().includes(query) || 
+                                      p.category.toLowerCase().includes(query);
+                return matchesCat && matchesSearch;
+            });
+
+            if (sortType === 'low-high') {
+                filtered.sort((a, b) => a.price - b.price);
+            } else if (sortType === 'high-low') {
+                filtered.sort((a, b) => b.price - a.price);
+            }
+
+            renderProducts(filtered);
+        }
+
+        function resetFilters() {
+            document.getElementById('searchInput').value = '';
+            document.getElementById('mobileSearchInput').value = '';
+            const firstBtn = document.querySelector('.cat-btn');
+            setCategory('All', firstBtn);
+        }
+
+        // Cart Management
+        function addToCart(id) {
+            const product = products.find(p => p.id === id);
+            const existing = cart.find(item => item.id === id);
+
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...product, qty: 1 });
+            }
+
+            updateCartUI();
+            const msg = currentLang === 'bn' 
+                ? `"${product.nameBn.slice(0, 22)}..." কার্টে যোগ হয়েছে!` 
+                : `"${product.nameEn.slice(0, 22)}..." added to cart!`;
+            showToast(msg);
+        }
+
+        function updateQty(id, delta) {
+            const item = cart.find(i => i.id === id);
+            if (!item) return;
+
+            item.qty += delta;
+            if (item.qty <= 0) {
+                cart = cart.filter(i => i.id !== id);
+            }
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const container = document.getElementById('cartItemsContainer');
+            const badge = document.getElementById('cartBadge');
+            const totalEl = document.getElementById('cartTotal');
+            const checkoutBtn = document.getElementById('checkoutBtn');
+            const waCartBtn = document.getElementById('waCartBtn');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            badge.textContent = totalItems;
+            totalEl.textContent = formatPrice(totalPrice);
+            checkoutBtn.disabled = cart.length === 0;
+            waCartBtn.disabled = cart.length === 0;
+
+            if (cart.length === 0) {
+                const emptyText = currentLang === 'bn' ? 'আপনার কার্ট বর্তমানে খালি' : 'Your cart is currently empty';
+                container.innerHTML = `
+                    <div class="text-center py-16">
+                        <i class="fa-solid fa-cart-arrow-down text-5xl text-slate-300 mb-3"></i>
+                        <p class="text-slate-500 font-medium">${emptyText}</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = cart.map(item => {
+                const itemName = currentLang === 'bn' ? item.nameBn : item.nameEn;
+                return `
+                    <div class="flex gap-3 bg-slate-50 p-3 rounded-2xl border border-slate-200/70">
+                        <img src="${item.image}" alt="${itemName}" class="w-16 h-16 rounded-xl object-cover bg-white">
+                        <div class="flex-1">
+                            <h4 class="text-sm font-bold text-slate-800 line-clamp-1">${itemName}</h4>
+                            <p class="text-sm font-extrabold text-brand-blue mt-0.5">${formatPrice(item.price)}</p>
+                            <div class="flex items-center gap-2 mt-2">
+                                <button onclick="updateQty(${item.id}, -1)" class="w-6 h-6 rounded-lg bg-white border border-slate-300 flex items-center justify-center text-xs font-bold hover:bg-slate-100">-</button>
+                                <span class="text-xs font-bold px-2">${item.qty}</span>
+                                <button onclick="updateQty(${item.id}, 1)" class="w-6 h-6 rounded-lg bg-white border border-slate-300 flex items-center justify-center text-xs font-bold hover:bg-slate-100">+</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function toggleCart() {
+            const drawer = document.getElementById('cartDrawer');
+            drawer.classList.toggle('hidden');
+        }
+
+        // Order entire cart directly via WhatsApp
+        function orderCartViaWhatsApp() {
+            if (cart.length === 0) return;
+            let text = "Hello SULTAN ENTERPRISE, I would like to order:\n\n";
+            let total = 0;
+            cart.forEach((item, idx) => {
+                const sub = item.price * item.qty;
+                total += sub;
+                text += `${idx + 1}. ${item.nameEn} (Qty: ${item.qty}) - ৳${sub}\n`;
+            });
+            text += `\nTotal Bill: ৳${total}\nPlease confirm availability & delivery.`;
+            window.open(`https://wa.me/8801723627246?text=${encodeURIComponent(text)}`, '_blank');
+        }
+
+        // Direct WhatsApp & Email Inquiry Handlers
+        function sendViaWhatsApp() {
+            const name = document.getElementById('inqName').value.trim();
+            const phone = document.getElementById('inqPhone').value.trim();
+            const msg = document.getElementById('inqMsg').value.trim();
+            if (!name || !msg) {
+                showToast(currentLang === 'bn' ? "অনুগ্রহ করে নাম এবং পণ্যের বিবরণ লিখুন।" : "Please enter your name and inquiry.");
+                return;
+            }
+            const fullText = `Hello SULTAN ENTERPRISE,\nName: ${name}\nPhone: ${phone}\nInquiry: ${msg}`;
+            window.open(`https://wa.me/8801723627246?text=${encodeURIComponent(fullText)}`, '_blank');
+        }
+
+        function sendViaEmail() {
+            const name = document.getElementById('inqName').value.trim();
+            const phone = document.getElementById('inqPhone').value.trim();
+            const msg = document.getElementById('inqMsg').value.trim();
+            if (!name || !msg) {
+                showToast(currentLang === 'bn' ? "অনুগ্রহ করে নাম এবং পণ্যের বিবরণ লিখুন।" : "Please enter your name and inquiry.");
+                return;
+            }
+            const subject = encodeURIComponent(`Product Inquiry from ${name} - Sultan Enterprise`);
+            const body = encodeURIComponent(`Customer Name: ${name}\nPhone: ${phone}\n\nRequired Items / Message:\n${msg}`);
+            window.location.href = `mailto:sultanahamed@gmail.com?subject=${subject}&body=${body}`;
+        }
+
+        // Checkout & Order Confirmation
+        function openCheckoutModal() {
+            toggleCart();
+            document.getElementById('checkoutModal').classList.remove('hidden');
+        }
+
+        function closeCheckoutModal() {
+            document.getElementById('checkoutModal').classList.add('hidden');
+        }
+
+        function confirmOrder(e) {
+            e.preventDefault();
+            const name = document.getElementById('custName').value;
+            cart = [];
+            updateCartUI();
+            closeCheckoutModal();
+            e.target.reset();
+            const msg = currentLang === 'bn' 
+                ? `ধন্যবাদ ${name}! আপনার অর্ডারটি সফলভাবে গৃহীত হয়েছে।` 
+                : `Thank you ${name}! Your order has been received successfully.`;
+            showToast(msg);
+        }
+
+        // Custom Toast Notification
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('toastBox');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        }
+
+        // Initialize Page
+        window.onload = function() {
+            renderProducts(products);
+            updateCartUI();
+        };
+    </script>
+</body>
+</html>
